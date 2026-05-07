@@ -2,6 +2,10 @@
 
 GitReverse turns a public GitHub repository URL or `owner/repo` slug into one concise natural-language prompt for AI coding assistants.
 
+
+<img width="1466" height="793" alt="Screenshot 2026-05-07 at 6 36 00 PM" src="https://github.com/user-attachments/assets/5c0f0ac0-cb6f-45bb-b993-911773a35753" />
+
+
 ## Server Configuration
 
 Users do not provide API keys. Configure at least one LLM provider as a server environment variable before running quick reverse:
